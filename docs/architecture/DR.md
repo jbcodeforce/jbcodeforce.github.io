@@ -29,9 +29,11 @@ The first curve illustrates the cost of the business impact depending of the len
 
 ![](./diagrams/RTO-cost.drawio.png)
 
-A less expensive solution that reduces the cost of recovery, has also an higher length of interruption. "Acceptable recovery cost" is the amount of $ the business is accepting to pay for a solution. From those curves we can deduct that backup and restore and warm standby will be acceptable solution. This assessment should be done for all application, as not all of them needs to be active-active. Enterprises use a 3-level classification mechanism: low = not strategic applications, high=  highly strategic to the company revenue and branding (e-commerce, fullfilment, inventory, payment), medium = the rest.
+A less expensive solution that reduces the cost of recovery, has also an higher length of interruption. 
 
-When the RPO line is going to the right and the Acceptable recovery cost line going too low, there may be no acceptable solution to support the DR strategy.
+**"Acceptable recovery cost"** is the amount of $ the business is accepting to pay for a solution. From those curves we can deduct that backup and restore and warm standby will be acceptable solution. This assessment should be done for all application, as not all of them needs to be active-active. Enterprises use a 3-level classification mechanism: low = not strategic applications, high=  highly strategic to the company revenue and branding (e-commerce, fullfilment, inventory, payment), medium = the rest.
+
+When the RTO line is going to the right and the Acceptable recovery cost line going too low, there may be no acceptable solution to support the DR strategy.
 
 ## Disaster Recovery patterns
 
