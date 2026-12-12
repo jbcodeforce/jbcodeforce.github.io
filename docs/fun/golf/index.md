@@ -1,7 +1,8 @@
 # Lessons analysis
 
-See also [new Renaud Poupard training](golf.md)
-
+* See also [new Renaud Poupard training](golf.md)
+* Follow [Jean-Baptiste Gonnet Youtube channel](https://www.youtube.com/@jean-baptistegonnet)
+* 
 ## Training session plan
 
 * 20 balls: Wedge warm up - line on the ground - goal is to make contact - 30, 50 and 70 yards. Work way up to full swing.
@@ -27,11 +28,22 @@ Try to train a lot on: Wedges, Driver, Putter.
 
 **Putting**
 
-- 10  out 10 at 3 feet different positions
+**Principles:**
+
+* "Pass a hold for 60cm max for first long putt: a short putt will never go in"
+* Can be aggressice on uphill
+* slow down a lot on downhill
+
+**Drills:**
+
+- 10 out 10 at 3 feet different positions
 - 8 out 10 at 5 feet
 - 5 out 10 at 8 feet
 - 18 holes at long distance: no 3 putts
 - 100 feet challenges: 5, 10, 15, 20 twice
+* Alignment exercise with two poles or club on the ground - follow the rails
+* Pass the gate with straight line
+* Pass the gate with curve.
 
 ### Prepare before a 18 holes course
 
@@ -239,7 +251,7 @@ shoulders tilted on average at 49d. Use the image of water dripping from right e
 ### Ajay 04/29/2026
 
 * right should lower: when looking from behind, we need to see the left arm and sholder
-* hip parallel to sholder, so get the left hip higher.
+* hip parallel to shoulder, so get the left hip higher.
 * when coming back from back swing, drop the hands. right shoulder, then extend the finish so the club go upper source at impact
 * the lower point is one club face behind the ball, Put the plevix in front of this point. So the ball does not need to be aligned on the left heel, but one club face in front of.
 * extends after impact and rotate hands
@@ -254,7 +266,7 @@ From [Pete Cowen's article](https://golftoday.co.uk/proshop-features-2014-pitchi
 * Working down, up and around to the finish, the rotation of the left shoulder effectively governs the movement of the arms, hands and clubhead
 * The momentum of the pitch is controlled by the turning motion of the upper body
 * The continuous turning of the left shoulder makes for a natural release of the left side and enables you to control arms and club
-
+* 50m select an easy club like Pitch or Approach Wedge, gripped lower and 3/4 swing to get greater control. Ball middle of stance. Short finish. 
 ### Drill #1
 
 * Comfortable set-up, the feet fairly close together, left toe turned out slightly, and weight just favouring the left side.
@@ -310,14 +322,6 @@ To control distance in the pitching arena; a ‘clockface’ principle that invo
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/CzdIs0qaArE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-
-## Putter
-
-* Use long putt to putt in a 5 foot square.
-* 3 to 5 foot putts exercise with 10 balls
-* Alignment exercise with two poles or club on the ground - follow the rails
-* Pass the gate with straight line
-* Pass the gate with curve.
 
 ## Bunker
 
