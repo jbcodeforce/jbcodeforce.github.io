@@ -38,9 +38,11 @@ extra:
       link: 'https://github.com/jbcodeforce'
     - icon: fontawesome/brands/linkedin
       link: 'https://linkedin.com/in/jeromeboyer'
-    - icon: fontawesome/solid/paper-plane
-      mailto: jerome@intelligent-automations.com
 extra_css: ["extra.css"]
+extra_javascript:
+  - javascripts/landing.js
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 plugins:
   - search:
       lang: en
@@ -58,6 +60,8 @@ markdown_extensions:
   - tables
   - md_in_html
   - pymdownx.smartsymbols
+  - pymdownx.arithmatex:
+      generic: true
  # - pymdownx.superfences:
  #     custom_fences:
  #       - name: mermaid
