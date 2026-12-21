@@ -43,7 +43,7 @@ Using continuous delivery approach and tool like ArgoCD, the deployment of all t
 * [Tekton](./tekton.md) for continuous integration and even deployment
 * [ArgoCD | Openshift Gitops](#openshift-gitops) for continuous deployment
 * [Kustomize.io](https://kustomize.io/) to templatize the deployment and support overlay mechanisms.
-* [git Action](#git-action) for continuous execution of development workflows right in your repository
+* [git Action](#git-actions) for continuous execution of development workflows right in your repository
 
 ## Git Actions
 

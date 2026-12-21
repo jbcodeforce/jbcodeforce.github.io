@@ -12,7 +12,6 @@ theme:
   favicon: images/logo-blue.drawio.png
   palette:
     scheme: default
-    # primary: blue
   language: en
   features:
       - content.code.annotate
@@ -40,8 +39,10 @@ extra:
       link: 'https://linkedin.com/in/jeromeboyer'
 extra_css: ["extra.css"]
 extra_javascript:
+  - https://cdn.jsdelivr.net/npm/abcjs@6.7.3/dist/abcjs-basic-min.min.js
   - javascripts/landing.js
   - javascripts/mathjax.js
+  - javascripts/abc-init.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 plugins:
   - search:
@@ -49,7 +50,6 @@ plugins:
   - minify:
       minify_html: true
   - mkdocstrings
-  #- mermaid2
 markdown_extensions:
   - abbr
   - attr_list
@@ -60,13 +60,7 @@ markdown_extensions:
   - tables
   - md_in_html
   - pymdownx.smartsymbols
-  - pymdownx.arithmatex:
-      generic: true
- # - pymdownx.superfences:
- #     custom_fences:
- #       - name: mermaid
-  #        class: mermaid
-  #        format: !!python/name:mermaid2.fence_mermaid_custom
+  - pymdownx.arithmatex
   - toc:
       permalink: true
       toc_depth: 3
@@ -77,152 +71,3 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.snippets
   - pymdownx.details
-  - pymdownx.critic
-  - pymdownx.caret
-  - pymdownx.keys
-  - pymdownx.mark
-  - pymdownx.tilde
-  - pymdownx.tabbed
-  - pymdownx.tasklist:
-      custom_checkbox: true
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
-
-nav:
-  - Home: 
-    - About: about.md
-    - Major contributions: contrib.md
-    - Skills: skills.md
-    - Blogs: blogs/index.md
-    - Repository list: https://github.com/jbcodeforce?tab=repositories
-  - Coding:
-      - Playground: coding/playground.md
-      - Dev & Ops:
-        - Agile: coding/agile.md
-        - Git summary: coding/git.md
-        - GitOps: coding/gitops.md
-        - Helm: coding/helm.md
-        - Tekton: coding/tekton.md
-        - ArgoCD: coding/argocd.md
-        - Finch: coding/finch.md
-      - Fun stuffs:
-        - puzzles: fun/puzzles.md
-        - Astronomy: fun/astronomy/index.md
-        - Physic - Newton: fun/astronomy/physic.md
-        - others: fun/index.md
-      - Java: 
-        - Introduction: java/index.md
-        - Java FAQ: java/FAQ.md
-        - Concurrency: java/concurrent.md
-        - Funqy: java/funqy.md
-        - Microprofile 3.x: java/microprofile.md
-        - Open Liberty: java/openliberty.md
-        - Quarkus: java/quarkus.md
-        - Rest assured: java/restassured.md
-        - SpringCloud: java/springcloud.md 
-        - TestContainer: coding/testcontainer.md 
-        - Vert.x: java/vertx.md
-        - VScode: java/java-vscode.md
-      - Podman: techno/podman.md
-      - React.js & next.js: coding/reactjs/index.md
-      - Python: https://jbcodeforce.github.io/python-code
-      - Knative: coding/knative.md
-      - Vue.js Studies:  https://jbcodeforce.github.io/vuejs-studies/
-      - Cloud native content IBM: https://cloudnative101.dev/ 
-      - My code templates: code-template.md
-  - Knowledge base: 
-    - The SA job: blogs/consultant-job.md
-    - Leadership:
-      - General notes: leadership/index.md
-      - 90 Days: leadership/first-90-days.md
-      - 7 Habits: leadership/7_habits.md
-      - Mindfulness: leadership/mindfulness.md
-      - Memory: leadership/memory.md
-      - Unicorn project: leadership/unicorn_project.md
-    - Architecture:
-      - Conduct System Design: architecture/system-design.md
-      - Event Driven Architecture: https://jbcodeforce.github.io/eda-studies
-      - TPC/IP summary: architecture/tcpip.md
-      - Flow architectures: architecture/flow-architectures.md
-      - Streaming processing: architecture/streaming.md
-      - Architecture decision: architecture/architectural-decisions.md
-      - DDD : https://jbcodef orce.github.io/eda-studies/ddd
-      - Disaster recovery: architecture/DR.md
-      - Istio: coding/istio/index.md
-      - Openshift Studies: https://jbcodeforce.github.io/openshift-studies
-    - Methodology: 
-      - Design Thinking: methodology/design-thinking/index.md
-      - Data intensive: methodology/data-intensive/index.md
-      - Event Storming: https://jbcodeforce.github.io/eda-studies/event-storming/
-      - Domain driven design: https://jbcodeforce.github.io/eda-studies/ddd/
-      - Lean startup: methodology/lean-startup.md
-      - Product manager: methodology/pm.md
-      - ABRD:
-        - Introduction: methodology/abrd/index.md
-        - Concepts: methodology/abrd/concept.md
-        - Rule Harvesting: methodology/abrd/harvesting.md
-      - Narratives: methodology/narrative.md
-    - Data:
-      - Introduction: data/index.md
-      - dbt: https://jbcodeforce.github.io/coding/dbt/
-      - Iceberg & others: techno/data/index.md
-      - Database play:  https://jbcodeforce.github.io/db-play/  
-      - Data topology: data/data-topology.md 
-      - Data integration: data/data-integration.md
-      - Data replication: data/data-replication.md 
-      - Data partitioning: data/data-partitioning.md 
-      - Streaming processing: architecture/streaming.md
-      - OpenData Hub: architecture/opendatahub.md
-      - OLAP: data/olap.md
-      - Cassandra: data/cassandra.md
-    - AI:
-      - Machine learning: https://jbcodeforce.github.io/ML-studies/#machine-learning
-      - Deep learning: https://jbcodeforce.github.io/ML-studies/ml/deep-learning/
-  - Techno:
-    - Apicurio: techno/apicurio.md
-    - Atlas: techno/atlas.md
-    - AWS body of knowledge: https://jbcodeforce.github.io/yarfba
-    - Colima: techno/colima.md
-    - Databricks: techno/databricks/index.md
-    - Docker: techno/docker.md
-    - Drools: techno/decisions/drools.md
-    - Egeria: techno/egeria.md
-    - Elastic Search: techno/elasticsrch.md
-    - Flink Studies: https://jbcodeforce.github.io/flink-studies/
-    - Grafana: techno/grafana/index.md 
-    - IBM:
-      - IBM Cloud: architecture/ibmcloud.md
-      - IBM Cloud Satellite: architecture/satellite.md
-      - Cloud object storage: techno/cos.md
-      - Cloud Pak Automation: 
-        - Overview: techno/cp4a/index.md
-        - BAI: techno/cp4a/bai.md
-        - ODM: techno/cp4a/odm.md
-        - Automation Decision Service: techno/cp4a/ads.md
-        - Process mining: techno/cp4a/process-mining.md
-      - Cloud Pak integration: 
-        - Overview: techno/integration/cp4i.md
-        - APIC: techno/integration/apic.md
-        - EEPM: techno/integration/eepm.md
-        - MQ: 
-          - Overview: techno/integration/mq.md
-          - MQ challenge: java/mqChallenge.md
-    - Kafka Studies: https://jbcodeforce.github.io/kafka-studies
-    - KAR: techno/kar.md
-    - Microcks: techno/microcks.md
-    - Minikube: techno/minikube.md
-    - Podman: techno/podman.md    
-    - Prometheus: techno/prometheus.md
-    - Rancher Desktop: techno/rancherdesktop.md
-    - Redis: techno/redis.md 
-    - Red Panda: https://jbcodeforce.github.io/redpanda-studies/
-    - Scaleway: techno/scaleway/index.md
-    - Solr: techno/solr.md
-    - Spark Studies: https://jbcodeforce.github.io/spark-studies/
-    - VScode: java/java-vscode.md
-    - WSL2-Ubuntu: techno/wsl2.md
-    
-
-
-    

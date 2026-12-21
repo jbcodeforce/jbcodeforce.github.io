@@ -226,7 +226,7 @@ Switch the Docker CLI to communicate with Minikube's Docker daemon instead of th
 
 ### With podman driver
 
-To be able to run minikube with a `podman` driver, the user needs to be a sudoers [see this note](../coding/playground.md#install-minikube-on-ubuntu):
+To be able to run minikube with a `podman` driver, the user needs to be a sudoers:
 
 ```sh
 minikube start --cpus 6 --memory 18g  --driver=podman

@@ -84,10 +84,6 @@ To enable this capability, we need `mpConfig-1.3` or `microprofile-3.0` feature.
 
 See [configuration for microprofile git repo](https://github.com/eclipse/microprofile-config). And [this tutorial](https://openliberty.io/guides/microprofile-config-intro.html#example-devops-pipeline).
 
-### CDI
-
-[CDI](#CDI) Contexts and Dependency Injection (CDI) to manage scopes and inject dependencies
-
 ## Fault tolerance
 
 [Fault Tolerance](https://microprofile.io/project/eclipse/microprofile-fault-tolerance) enables us to build resilient microservices by separating the execution logic from business logic. Key aspects of the Fault Tolerance API includes well known resilience patterns like TimeOut, RetryPolicy, Fallback, Bulkhead (isolate failure), and Circuit Breaker (fail fast) processing.

@@ -7,4 +7,5 @@
 * [Music](./music/index.md)
     * [Theory](./music/index.md/#base)
     * [Independance des mains](./music/independence_main.md)
+    * [Improvisations](./music/improvisation.md)
     * [Morceaux](./music/morceaux.md)
