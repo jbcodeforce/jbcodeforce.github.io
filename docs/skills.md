@@ -109,4 +109,4 @@ I will try to assess the skill level using the following definitions:
 
 ## List of contributions
 
-[See the assets list](./assets.md)
+[See the assets list](./about.md/#assets)

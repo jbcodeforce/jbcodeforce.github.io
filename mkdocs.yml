@@ -53,9 +53,7 @@ plugins:
 markdown_extensions:
   - abbr
   - attr_list
-  - md_in_html
   - admonition
-  - codehilite
   - footnotes
   - tables
   - md_in_html
@@ -68,6 +66,142 @@ markdown_extensions:
   - pymdownx.highlight:
       anchor_linenums: true
   - pymdownx.inlinehilite
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: abc
+          class: abc
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.snippets
   - pymdownx.details
+nav:
+  - Home: 
+    - About: about.md
+    - Major contributions: contrib.md
+    - Skills: skills.md
+    - Blogs: blogs/index.md
+    - Repository list: https://github.com/jbcodeforce?tab=repositories
+  - Coding:
+      - Playground: coding/playground.md
+      - Dev & Ops:
+        - Agile: coding/agile.md
+        - Git summary: coding/git.md
+        - GitOps: coding/gitops.md
+        - Helm: coding/helm.md
+        - Tekton: coding/tekton.md
+        - ArgoCD: coding/argocd.md
+        - Finch: coding/finch.md
+      - Fun stuffs:
+        - puzzles: fun/puzzles.md
+        - Astronomy: fun/astronomy/index.md
+        - Physic - Newton: fun/astronomy/physic.md
+        - others: fun/index.md
+      - Java: 
+        - Introduction: java/index.md
+        - Java FAQ: java/FAQ.md
+        - Concurrency: java/concurrent.md
+        - Microprofile 3.x: java/microprofile.md
+        - Open Liberty: java/openliberty.md
+        - Quarkus: java/quarkus.md
+        - Rest assured: java/restassured.md
+        - SpringCloud: java/springcloud.md 
+        - TestContainer: coding/testcontainer.md 
+        - Vert.x: java/vertx.md
+        - VScode: java/java-vscode.md
+      - Podman: techno/podman.md
+      - React.js & next.js: coding/reactjs/index.md
+      - Python: https://jbcodeforce.github.io/python-code
+      - Knative: coding/knative.md
+      - Vue.js Studies:  https://jbcodeforce.github.io/vuejs-studies/
+      - Cloud native content IBM: https://cloudnative101.dev/ 
+      - My code templates: code-template.md
+  - Knowledge base: 
+    - The SA job: blogs/consultant-job.md
+    - Leadership:
+      - General notes: leadership/index.md
+      - 90 Days: leadership/first-90-days.md
+      - 7 Habits: leadership/7_habits.md
+      - Mindfulness: leadership/mindfulness.md
+      - Memory: leadership/memory.md
+      - Unicorn project: leadership/unicorn_project.md
+    - Architecture:
+      - Conduct System Design: architecture/system-design.md
+      - Event Driven Architecture: https://jbcodeforce.github.io/eda-studies
+      - TPC/IP summary: architecture/tcpip.md
+      - Flow architectures: architecture/flow-architectures.md
+      - Streaming processing: architecture/streaming.md
+      - Architecture decision: architecture/architectural-decisions.md
+      - DDD : https://jbcodef orce.github.io/eda-studies/ddd
+      - Disaster recovery: architecture/DR.md
+      - Istio: coding/istio/index.md
+      - Openshift Studies: https://jbcodeforce.github.io/openshift-studies
+      - GCP: architecture/gcp.md
+    - Methodology: 
+      - Design Thinking: methodology/design-thinking/index.md
+      - Data intensive: methodology/data-intensive/index.md
+      - Event Storming: https://jbcodeforce.github.io/eda-studies/event-storming/
+      - Domain driven design: https://jbcodeforce.github.io/eda-studies/ddd/
+      - Lean startup: methodology/lean-startup.md
+      - Release It: coding/release_it.md
+      - Product manager: methodology/pm.md
+      - ABRD:
+        - Introduction: methodology/abrd/index.md
+        - Concepts: methodology/abrd/concept.md
+        - Rule Harvesting: methodology/abrd/harvesting.md
+      - Narratives: methodology/narrative.md
+    - Data:
+      - Introduction: data/index.md
+      - dbt: https://jbcodeforce.github.io/coding/dbt/
+      - Iceberg & others: techno/data/index.md
+      - Database play:  https://jbcodeforce.github.io/db-play/  
+      - Data topology: data/data-topology.md 
+      - Data integration: data/data-integration.md
+      - Data replication: data/data-replication.md 
+      - Data partitioning: data/data-partitioning.md 
+      - Streaming processing: architecture/streaming.md
+      - OpenData Hub: architecture/opendatahub.md
+      - OLAP: data/olap.md
+      - Cassandra: data/cassandra.md
+    - AI:
+      - Machine learning: https://jbcodeforce.github.io/ML-studies/#machine-learning
+      - Deep learning: https://jbcodeforce.github.io/ML-studies/ml/deep-learning/
+  - Techno:
+    - Apicurio: techno/apicurio.md
+    - Atlas: techno/atlas.md
+    - AWS body of knowledge: https://jbcodeforce.github.io/yarfba
+    - Colima: techno/colima.md
+    - Databricks: techno/databricks/index.md
+    - Docker: techno/docker.md
+    - Drools: techno/decisions/drools.md
+    - Egeria: techno/egeria.md
+    - Elastic Search: techno/elasticsrch.md
+    - Flink Studies: https://jbcodeforce.github.io/flink-studies/
+    - Grafana: techno/grafana/index.md 
+    - IBM:
+      - IBM Cloud: architecture/ibmcloud.md
+      - IBM Cloud Satellite: architecture/satellite.md
+      - Cloud object storage: techno/cos.md
+      - Cloud Pak Automation: 
+        - Overview: techno/cp4a/index.md
+        - BAI: techno/cp4a/bai.md
+        - ODM: techno/cp4a/odm.md
+        - Automation Decision Service: techno/cp4a/ads.md
+        - Process mining: techno/cp4a/process-mining.md
+      - Cloud Pak integration: 
+        - Overview: techno/integration/cp4i.md
+        - APIC: techno/integration/apic.md
+        - EEPM: techno/integration/eepm.md
+        - MQ: 
+          - Overview: techno/integration/mq.md
+          - MQ challenge: java/mqChallenge.md
+    - Kafka Studies: https://jbcodeforce.github.io/kafka-studies
+    - KAR: techno/kar.md
+    - Microcks: techno/microcks.md
+    - Minikube: techno/minikube.md
+    - Podman: techno/podman.md    
+    - Prometheus: techno/prometheus.md
+    - Redis: techno/redis.md 
+    - Scaleway: techno/scaleway/index.md
+    - Solr: techno/solr.md
+    - Spark Studies: https://jbcodeforce.github.io/spark-studies/
+    - VScode: java/java-vscode.md
+    - WSL2-Ubuntu: techno/wsl2.md

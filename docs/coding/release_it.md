@@ -1,6 +1,6 @@
 # Release IT
 
-Personal notes and summary of excellent Michael Nygard's book: [Release it](https://pragprog.com/book/mnee/release-it)
+Personal notes and summary of the excellent Michael Nygard's book: [Release it](https://pragprog.com/book/mnee/release-it)
 
 Enterprise-class simply means that the software must be available, or the company loses money.
 

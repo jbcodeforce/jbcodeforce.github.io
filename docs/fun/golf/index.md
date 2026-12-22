@@ -1,6 +1,6 @@
 # Lessons analysis
 
-* See also [new Renaud Poupard training](golf.md)
+* See also [new Renaud Poupard training](./golf.md)
 * Follow [Jean-Baptiste Gonnet Youtube channel](https://www.youtube.com/@jean-baptistegonnet)
 * 
 ## Training session plan
@@ -233,8 +233,6 @@ shoulders tilted on average at 49d. Use the image of water dripping from right e
 
 ![](./images/0914-1.png)
 
-
-![](./images/)
 
 ### Other full swing videos from practices
 

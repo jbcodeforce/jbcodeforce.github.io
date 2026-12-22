@@ -200,8 +200,17 @@ width: 8rem;
 
 .book-image img {
     display: block;
-    width: 100%; /* Make the image fill its container */
-    height: auto;
+    width: 250px; /* Same size box for every cover */
+    height: 380px;
+    max-width: 100%;
+    object-fit: contain; /* Keep aspect ratio, never distort */
+    object-position: top left;
+}
+
+/* For square images with white margins around the cover: fill the box and crop the margins */
+.book-image img.cover-fill {
+    object-fit: cover;
+    object-position: center;
 }
 
 .book-details {

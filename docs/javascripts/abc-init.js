@@ -1,8 +1,9 @@
-document$.subscribe(function() {
-  document.querySelectorAll('pre code.language-abc').forEach(function(block) {
-    const abcText = block.textContent;
+document$.subscribe(function () {
+  document.querySelectorAll('pre.abc').forEach(function (pre) {
+    const abcText = pre.textContent;
     const container = document.createElement('div');
-    block.parentElement.replaceWith(container);
-    ABCJS.renderAbc(container, abcText, { responsive: "resize" });
+    container.className = 'abc-score';
+    pre.replaceWith(container);
+    ABCJS.renderAbc(container, abcText, { responsive: 'resize' });
   });
 });

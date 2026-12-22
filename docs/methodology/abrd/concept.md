@@ -167,6 +167,4 @@ The Enhancing cycle is a transition phase in which last minute changes can be ma
 
 ![7](./images/cycle4.png)
 
-
-
 It is important to note that there will almost certainly be some need to enhance the rule business object model to add some new facts, attributes, or entities. These modifications should follow the standard release management process of the core business application using continuous build and delivery.
