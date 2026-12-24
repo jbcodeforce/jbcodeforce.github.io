@@ -29,7 +29,7 @@ Le cycle des quintes est un outil visuel fondamental en musique qui organise les
 
 | Gamme | MD | MG | ensemble |
 | ----- |---- | ---- | ----- | 
-| C major | | | |
+| C major- toutes les notes blanches | | | |
 | G major |	| | |
 | D major |	| | |
 | A major |	| | |
@@ -37,17 +37,61 @@ Le cycle des quintes est un outil visuel fondamental en musique qui organise les
 | B major |	| | |
 | F#  |	| | |
 
+* Gamme majeure: 1 ton, 1 ton, 1/2 ton, 1 ton, 1 ton, 1 ton, 1/2 ton
+* La gamme naturelle mineure se retrouve a partir de la gamme majeure, et en partant de la 6ieme note de cette gamme. ex: C -> A 6ieme note.
+* Gamme Pentotonique: 1,2,3,5,6 notes de la gamme
+
+### Accords
+
+Un accord musical se construit en empilant des notes espacées par des intervalles de tierces (une note sur deux dans une gamme) au-dessus d'une note de départ appelée la fondamentale.
+
+* Pour bâtir une triade, on prend une gamme et on empile trois notes: fondamentale, tierce, quinte.
+
+| Type d'accord	| Structure (en demi-tons)| Exemple en Do (C)	| Sonorité |
+|:---|:---|:---|:---|
+| Majeur | Tierce majeure (+4) + Tierce mineure (+3)  | Do – Mi – Sol	| Joyeux, lumineux, stable |
+| Mineur | Tierce mineure (+3) + Tierce majeure (+4) | Do – Mi♭ – Sol | Mélancolique, doux, sérieux |
+| Diminué | Tierce mineure (+3) + Tierce mineure (+3) | Do – Mi♭ – Sol♭ | Tendu, instable, dramatique |
+| Augmenté | Tierce majeure (+4) + Tierce majeure (+4) | Do – Mi – Sol♯ | Flottant, mystérieux, suspendu |
+
+
+* Les accords de 7e: Do – Mi – Sol – Si pour un Cmaj7, ou Do – Mi – Sol – Si♭ pour un C7.
+* On passe d'un accord majeur a un mineur en diminuant la tierce d'un demi ton.
+* Dans un accord, si la quinte est en bemol, d'accord est diminue. noté dim ou avec un petit cercle °
+* Un accord augmente lorsque la quinte est en Dieze.
+* Pour les renversements : On garde les mêmes notes, mais on change la note la plus grave 
 
 ```abc
 X:1
-T:C Major Scale (Treble Clef)
+T:Construction des accords en Do
 M:4/4
-L:1/4
-K:C clef=treble
-C D E F | G A B c |
+L:1/2
+K:C
+"C"[CEG] "Cm"[C_EG] | "Cdim"[C_E_G] "Caug"[CE^G] |]
 ```
 
-* Gamme Pentotonique: 1,2,3,5,6 notes de la gamme
+
+```abc
+X:1
+T:Notes bémolisées et accords diminués
+M:4/4
+L:1/2
+K:C
+"Cdim"[C_E_G] "Cdim7"[C_E_G__B] |]
+```
+
+Un accord diminué s'enchaîne le plus efficacement comme accord de passage chromatique : placez-le un demi-ton en dessous de l'accord cible pour créer une tension qui se résout naturellement en montant.
+* En tonalité de Sol (G) : G → G♯dim7 → Am7 (la basse monte : Sol → Sol♯ → La).
+* Autre classique en Sol : Am7 → A♯dim7 → Bm7 (la basse monte : La → La♯ → Si).
+
+```abc
+X:1
+T:Enchainement d'accords diminues en Sol
+M:4/4
+L:1/2
+K:G
+"G"[GBd] "G#dim7"[^GBdf] | "Am7"[Aceg] "D7"[cdfa] | "F#dim"[FAc] "G"[GBd] |]
+```
 
 ### Tonalite
 
@@ -73,11 +117,25 @@ Un accord en C majeur est `iii` en A mineur, un `IV` en G majeur, ...
 **Common progressions:**
 
 * I – IV – V – I (authentic cadence, the backbone of tonal music)
-* I – vi – IV – V (the '50s doo-wop / "standards" loop)
+* I – vi – IV – V (the '50s doo-wop / "standards" loop). [G – Em – C – D]
 * ii – V – I (the jazz basic)
 * I – vi – ii – V (the 3–6–2–5 cycle)
+* I – V – vi – IV (Pop / Folk staple) (let it be): [G – D – Em – C]
+* IV – iii – ii – I  (Jazzier / Neo-soul)  [Cmaj7 – Bm7 – Am7 – Gmaj7]
+* vi – IV – I – V.  Ballad / Soulful: (Em – C – G – D)
 
-## Rythme
+
+```abc
+X:1
+T:G Major Diatonic Chords
+M:4/4
+L:1/4
+K:G
+"G"[GBd] "Am"[Ace] "Bm"[Bdf] "C"[ceg] | "D"[dfa] "Em"[egb] "F#dim"[fac'] "G"[GBd] |]
+w:  I ii iii IV V vi viio
+```
+
+## Rythmes
 
 Entrainement different rythmes with different tonalitees:
 
@@ -169,7 +227,19 @@ Entrainement different rythmes with different tonalitees:
     * Stand by me:  C C Am Am | F G C C 
     * Let it Be: C G Am F | C G F C
 
-    
-## Independencance des mains
+## Note de Passage
 
-* [Independance des mains](./independence_main.md)
+Quand on joue les accords en main droite, on ajoute une note, dans la gamme jouee, apres l'accord, pour faciliter la transition.
+
+On joue pedale droite pour le transfer entre accords
+
+## Planning exercises
+
+Cibler 3 parties par session. Une session par jour.
+1. [Independance des mains](./independence_main.md)
+1. [Arpeges](#arpege)
+1. [Gammes](#gammes)
+1. [Rythme](#rythmes)
+1. [Morceaux a' travailler](morceaux.md)
+
+# [Impro](./improvisation.md)

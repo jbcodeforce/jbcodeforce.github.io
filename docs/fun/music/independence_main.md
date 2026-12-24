@@ -2,10 +2,41 @@
 
 ## 2.8 Hugo lesson
 
-| MG| 5 |  4 |  3 |  2 |  1 | MG | 1 | 2 | 3 | 4 | 5 |
+|doigte | 5 |  4 |  3 |  2 |  1 | MG | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| C | D | E | F | G | |  C | D | E | F | G |
+| |  C | D | E | F | G | |  C | D | E | F | G |
 
+monter - descendre:
+
+1. MD, MG, Ensemble:
+1. MD x2 vitesse de la MG: ensemble, MD, ensemble, MD
+1. 3 notes MD pour 1 note MG
+1. 3 notes MD pour 2 notes MG au tempo 1 et 2-1/2
+  ```abc
+  X:1
+  T:Independance mains #1
+  M:3/4
+  L:1/8
+  %%staves {1 2}
+  V:1 clef=treble
+  V:2 clef=bass
+  [V:1]  C2 D2 E2  | F2 G2 F2 | E2 D2 C2 | D2 E2 F2 | G2 F2 E2 :|
+  [V:2]  C,2 z D, z2 | E,2 z F, z2  | G,2 z F, z2 | E,2 z D, z2 | C,2 z4 :|
+  ```
+
+1. Changer les mains: MG plus vite que main droite
+1. Jouer les accords en MG
+  ```abc
+  X:1
+  T:Independance mains #2
+  M:4/4
+  L:1/4
+  %%staves {1 2}
+  V:1 clef=treble
+  V:2 clef=bass
+  [V:1]  C D E F  | G F E D | C4 :|
+  [V:2]  [C,E,G,]4 |   [C,E,G,]4 |  [C,E,G,]4  :|
+  ```
 
 ## gammes majeures ou mineures
 
@@ -25,3 +56,6 @@ Changer de gamme: G, D, A, E, B, F#, Eb
   * *G et Am renversés :* `G` = $D_5 G_3 B_1$ | `Am` = $E_5 A_3 C_1$
 
 ---
+
+
+[>> Back to index](./index.md)
