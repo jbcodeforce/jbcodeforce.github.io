@@ -14,6 +14,27 @@
 * square brackets ([CEG]), place chord
 * z = Rest for one default unit length - Z = One full measure of visible silence
 
+## From a Lead Sheet
+
+[From Matt Hodge Music video.](https://www.youtube.com/watch?v=e4RwdKrOvh4)
+
+```abc
+X:1
+T:Lead Sheet
+M:4/4
+L:1/8
+K:G
+D2 | "G" B3 D "Bm/F#" B3 G | "Em" G2 F2 E2 F2 | "C" D3 G "G/B" B,2 E2 | "Am7" C8 |]
+```
+
+* Work on melody - then lower note of the accord - together. Bm/F#, means playing F# at the bottom [F#, B D]
+* Full Chord - played them octable below C4/ Em: [E,G,B,]. G/B: B at the bottom: [B,D,G,]- Am7: [A,C,E,G]
+* Play the LF with Bounce pattern: lower note at octabe below, and 2 or 3 chors notes one octave higher. Em which is longer can be played twice in the measure
+* Play chord as 3 notes arpeggio. Can also do a 158: root - quinte and root one octave higher
+* Add one note of the chord to the RH in the middle of the melody. Or add the 2nd after root note of the chord.
+
+
+
 ## B.E. King: "Stand by me"
 
 Many common arrangements sit in A major around 118–120 BPM in 4/4, though some published editions list B♭ major or C major. 
@@ -36,13 +57,13 @@ V:1 clef=treble
 V:2 clef=bass
 K:A
 % --- Verse (Bars 1-8) ---
-[V:1] "A" E2 G2 A2 E2 | "A" G4 z4 | "F#m" E2 G2 A2 E2 | "F#m" G4 z4 |
+[V:1] "A" E G A E | "A" G4 | "F#m" E G A E | "F#m" G4 |
 w: When the night has come, and the land is dark,
-[V:2] [A,,E,A,]8 | [A,,E,A,]8 | [F,,C,F,]8 | [F,,C,F,]8 |
+[V:2] [A,,E,A,]4 | [A,,E,A,]4 | [F,,C,F,]4 | [F,,C,F,]4 |
 % --- Verse Part 2 (Bars 9-16) ---
-[V:1] "D" F2 E2 D2 F2 | "E" E4 z4 | 
+[V:1] "D" F E D F | "E" E4 | 
 w: and the moon is the on-ly light we'll see.
-[V:2] [D,,A,,D,]8 | [E,,B,,E,]8 | 
+[V:2] [D,,A,,D,]4 | [E,,B,,E,]4 | 
 % --- Verse Part 3 / Pre-Chorus (Bars 17-24) ---
 [V:1] "A" A4 z2 E2 | "A" A2 G2 E2 A2- | "A" A2 z2 z2 E2 | "F#m" A2 G2 E2 A2- |
 w:  * No I won't be a-fraid, no I won't be a-fraid,
@@ -107,6 +128,7 @@ K:A clef=bass
 
 5. **Changer le rythme main gauche** aligné avec la note basse (`A`, `B`, `C`, `D`).
 
+
 ## Bob Marley 'No woman no cry"
 
 Uses the signature C - G/B - Am - F turnaround and C - F - C - G chorus cadence.
@@ -141,5 +163,46 @@ w: In this great fu-ture, you can't for-get your past,
 w: So dry your tears, I say.
 ```
 
+## "Conquest of the paradise" Vangelis
+* Key: D Minor (one flat: B♭)
+* MG chords:
+      * Dm: D – F – A
+      * A:  A – C♯ – E (watch out for the C♯!)
+      * C:  C – E – G
+      * F:  F – A – C
+      * B♭: B♭ – D – F
+
+```abc
+X:1
+T:Conquest of Paradise - MG (Introduction)
+C:Vangelis
+M:4/4
+L:1/4
+Q:1/4=74
+K:Dm
+V:1 clef=bass
+|: "^x3" D, D,/2 D,/2 D, D,/2 D,/2 D, D, & D,,6- |  D, D,/2 D,/2 D, D,/2 D,/2 D, D, & D,,6 |  D, D,/2 D,/2 D, D,/2 D,/2 D, D, & D,,6:| \  D, D,/2 D,/2 D, D,/2 D,/2 D, A,/2 & D,,6|
+```
+
+
+```abc
+X:1
+T:Conquest of Paradise (Main Theme)
+C:Vangelis
+M:4/4
+L:1/4
+Q:1/4=74
+%%staves {1 2}
+K:Dm
+V:1 clef=treble
+"Dm" F3/2 E/2 D ^C D/2| "A"F3/2 E/ D | "Dm"E2 F | "C"G3/2 F/ E |
+"F"F2 G | "C"A3/2 G/ F | "Bb"E2 D | "A"^C3 |]
+V:2 clef=bass
+ D,,4 | D4 | [A,,3^C,3E,3] | [D,3F,3A,3] | [C,3E,3G,3] |
+[F,3A,3C3] | [C,3E,3G,3] | [_B,,3D,3F,3] | [A,,3^C,3E,3] |]
+```
+
+Other MG: [D,3F,3A,3] | [A,,3^C,3E,3] | [D,3F,3A,3] | [C,3E,3G,3] |
+[F,3A,3C3] | [C,3E,3G,3] | [_B,,3D,3F,3] | [A,,3^C,3E,3]
 
 [>> Back to index](./index.md)

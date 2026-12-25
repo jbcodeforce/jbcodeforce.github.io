@@ -236,6 +236,7 @@ On joue pedale droite pour le transfer entre accords
 ## Planning exercises
 
 Cibler 3 parties par session. Une session par jour.
+
 1. [Independance des mains](./independence_main.md)
 1. [Arpeges](#arpege)
 1. [Gammes](#gammes)
