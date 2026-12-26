@@ -101,6 +101,8 @@ Un morceau de musique est organize autour d'une note / root de la gamme = la ton
 
 Tonality starts with a scale, which generates a chord family. 
 
+### Tonalite Majeure
+
 Example: C major. Stack thirds on each of its seven notes and you get the diatonic chords:
 
 | Degree |	Chord |	Notes|
@@ -111,6 +113,7 @@ Example: C major. Stack thirds on each of its seven notes and you get the diaton
 | IV    | F major |	F–A–C |
 | V     | G major |	G–B–D |
 | vi    | A minor |	A–C–E |
+| VIIo  | Bdim    | B-D-F |
 
 Un accord en C majeur est `iii` en A mineur, un `IV` en G majeur, ...
 
@@ -133,6 +136,30 @@ L:1/4
 K:G
 "G"[GBd] "Am"[Ace] "Bm"[Bdf] "C"[ceg] | "D"[dfa] "Em"[egb] "F#dim"[fac'] "G"[GBd] |]
 w:  I ii iii IV V vi viio
+```
+
+### Tonalite Mineure
+
+To build the 7 diatonic triads in a natural minor key, stack every other note (in thirds) from the minor scale
+
+| Degree |	Chord |	Notes|
+|-------- | ----- | ---- |
+| i	    | A minor |	A–C–E |
+| IIo    | Bdim | B-D–F |
+| III   | C major | C–E–G |
+| iv    | Dm |	D-F-A |
+| v     | Em |	E-G–B |
+| VI    | F |	F-A–C |
+| VII    | G |	G–B–D |
+
+```abc
+X:1
+T:A Natural Minor Diatonic Triads
+M:4/4
+L:1/4
+K:Am
+"i (Am)" [ACE] "ii° (Bdim)" [BDF] "III (C)" [CEG] "iv (Dm)" [DFA] |
+"v (Em)" [EGB] "VI (F)" [FAC] "VII (G)" [GBD] "i (Am)" [ACE] |]
 ```
 
 ## Rythmes

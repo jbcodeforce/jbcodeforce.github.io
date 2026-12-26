@@ -1,6 +1,6 @@
 # Independencance des mains 
 
-## 2.8 Hugo lesson
+## Hugo lesson 2.8
 
 |doigte | 5 |  4 |  3 |  2 |  1 | MG | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -47,6 +47,31 @@ monter - descendre:
 * **c) 1 - 2 - 3 - 5**
 
 Changer de gamme: G, D, A, E, B, F#, Eb
+
+### Enchainer 4 notes des gammes
+
+* Gamme majeur + 3 notes 1/2 - counter clock quinte circle:
+
+| MG | MD |
+| --- | ---|
+| C | C D E F |
+| F | F G A Bb |
+| Bb | Bb C D Eb |
+| Eb | Eb F G Ab |
+| Ab | Ab Bb C Db |
+| Db | Dd Eb F G |
+
+* Clockwise quite circle
+
+| MG | MD |
+| --- | ---|
+| C | C D E F G |
+| G | G A B C D |
+| D | D E F# G A |
+| A | A B C# D E |
+| E | E F# G# A B |
+
+
 
 ## 4.3 Techniques main gauche
 

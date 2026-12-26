@@ -1,5 +1,14 @@
 # Morceaux A Travailler
 
+## Apprendre un morceau
+
+1. **Jouer la mélodie simplifiée**
+1. **Travailler la suite des accords**
+1. **Main ensemble - root note main gauche**
+1. **Main ensemble - accord plaque**
+1. **Tempo de lent a plus rapide que la vitesse du morceau**
+1. **Jouer le morceau**
+
 ## Notation abc
 * X: Reference number (required to start a tune, e.g., X:1).
 * M: Meter / time signature
@@ -27,9 +36,9 @@ K:G
 D2 | "G" B3 D "Bm/F#" B3 G | "Em" G2 F2 E2 F2 | "C" D3 G "G/B" B,2 E2 | "Am7" C8 |]
 ```
 
-* Work on melody - then lower note of the accord - together. Bm/F#, means playing F# at the bottom [F#, B D]
-* Full Chord - played them octable below C4/ Em: [E,G,B,]. G/B: B at the bottom: [B,D,G,]- Am7: [A,C,E,G]
-* Play the LF with Bounce pattern: lower note at octabe below, and 2 or 3 chors notes one octave higher. Em which is longer can be played twice in the measure
+1. Work on melody - then lower note of the accord - together. Bm/F#, means playing F# at the bottom [F#, B D]
+* Full Chord - played  octave below C4/ Em: [E,G,B,]. G/B: B at the bottom: [B,D,G,]- Am7: [A,C,E,G]
+* Play the LF with Bounce pattern: lower note at octabe below, and 2 or 3 chors notes one octave higher. Em, in measure 3, is longer, can be played twice in the measure
 * Play chord as 3 notes arpeggio. Can also do a 158: root - quinte and root one octave higher
 * Add one note of the chord to the RH in the middle of the melody. Or add the 2nd after root note of the chord.
 
@@ -37,49 +46,41 @@ D2 | "G" B3 D "Bm/F#" B3 G | "Em" G2 F2 E2 F2 | "C" D3 G "G/B" B,2 E2 | "Am7" C8
 
 ## B.E. King: "Stand by me"
 
-Many common arrangements sit in A major around 118–120 BPM in 4/4, though some published editions list B♭ major or C major. 
+Many common arrangements sit in A major around 118–120 BPM in 4/4, though some published editions list B♭ major or C major [C, Am, F, G ]. 
 
-The Chord progression:
+The Chord progression [I vi IV V]:
 
 | I | IV | I | vi | IV | V |
 |---|----|---|----|----|---|
-|G | C | G | Em | C | D |
-
+| G | C  | G | Em | C  | D |
+| C | F  | C | Am | F  | G |
 
 ```abc
 X:1
 T:Stand by Me
 M:4/4
-L:1/4
+T:Stand by Me
+C:Ben E. King, Jerry Leiber, Mike Stoller
+M:4/4
+L:1/8
 Q:1/4=120
-%%staves {1 2}
-V:1 clef=treble
-V:2 clef=bass
 K:A
-% --- Verse (Bars 1-8) ---
-[V:1] "A" E G A E | "A" G4 | "F#m" E G A E | "F#m" G4 |
-w: When the night has come, and the land is dark,
-[V:2] [A,,E,A,]4 | [A,,E,A,]4 | [F,,C,F,]4 | [F,,C,F,]4 |
-% --- Verse Part 2 (Bars 9-16) ---
-[V:1] "D" F E D F | "E" E4 | 
-w: and the moon is the on-ly light we'll see.
-[V:2] [D,,A,,D,]4 | [E,,B,,E,]4 | 
-% --- Verse Part 3 / Pre-Chorus (Bars 17-24) ---
-[V:1] "A" A4 z2 E2 | "A" A2 G2 E2 A2- | "A" A2 z2 z2 E2 | "F#m" A2 G2 E2 A2- |
-w:  * No I won't be a-fraid, no I won't be a-fraid,
-[V:2] [A,,E,A,]8 | [A,,E,A,]8 | [A,,E,A,]8 | [F,,C,F,]8 |
-% Verse Part 4 / Pre-Chorus (Bars 25-32) ---
-[V:1] "F#m" A2 z2 z2 E2 | "D" F2 E2 D2 F2 | "E" E4 C2 B,2 | "A" A,8- | A,4 z4 |
-w: fraid Just as long as you stand, stand by me.
-[V:2] [F,,C,F,]8 | [D,,A,,D,]8 | [E,,B,,E,]8 | [A,,E,A,]8 | [A,,E,A,]8 |
-% --- Chorus (Bars 33-40) ---
-[V:1] "A" c2 c2 A2 E2 | "A" c2 c2 A4 | "F#m" A2 A2 F2 E2 | "F#m" A4 z4 |
-w: So dar-ling, dar-ling, stand by me, oh stand by me.
-[V:2] [A,,E,A,]8 | [A,,E,A,]8 | [F,,C,F,]8 | [F,,C,F,]8 |
-%
-[V:1] "D" F2 F2 "E" E2 D2 | "E" E4 C2 B,2 | "A" A,8- | A,4 z4 |]
-w: Oh stand, stand by me, stand by me.
-[V:2] [D,,A,,D,]4 [E,,B,,E,]4 | [E,,B,,E,]8 | [A,,E,A,]8 | [A,,E,A,]8 |]
+% --- Verse ---
+"A" E2 G2 A2 E2 | "A" G4 z4 | "F#m" E2 G2 A2 E2 | "F#m" G4 z4 |
+w: When the night has come, | and the land is dark, |
+"D" F2 E2 D2 F2 | "E" E4 z4 | "A" A4 z2 E2 |
+w: and the moon is the | on-ly light we'll | see. No I |
+% --- Pre-Chorus ---
+"A" A2 G2 E2 A2- | "A" A2 z2 z2 E2 | "F#m" A2 G2 E2 A2- | "F#m" A2 z2 z2 E2 |
+w: won't be a-fraid, | * no I | won't be a-fraid, | * just as |
+"D" F2 E2 D2 F2 | "E" E4 C2 B,2 | "A" A,8- | "A" A,4 z4 |
+w: long as you stand, | stand by me. | _ | |
+% --- Chorus ---
+"A" c2 c2 A2 E2 | "A" c2 c2 A4 | "F#m" A2 A2 F2 E2 | "F#m" A4 z4 |
+w: So dar-ling, dar-ling, | stand by me, | oh stand by me. | |
+"D" F2 F2 "E" E2 D2 | "E" E4 C2 B,2 | "A" A,8- | "A" A,4 z4 |]
+w: Oh stand, stand by | me, stand by | me. | |
+
 ```
  
 **Iconic Syncopated Bassline (The Classic Riff):** If you want the rhythmic feel of the original track, this is the standard left-hand bass pattern:
@@ -88,7 +89,7 @@ w: Oh stand, stand by me, stand by me.
 X:1
 T:Stand by Me (Left Hand - Block Chords)
 M:4/4
-L:1/4
+L:1/8
 Q:1/4=120
 K:A clef=bass
 "A" A,,3 E, A,,2 G,,2 | "A" A,,3 E, A,,2 G,,2 | "F#m" F,,3 C, F,,2 E,,2 | "F#m" F,,3 C, F,,2 E,,2 |
@@ -103,8 +104,18 @@ K:A clef=bass
 *Chercher fondamentale, mélodie puis accord.*
 
 * **Fondamentale :** `F` `G` `A` `G`
-* **Mélodie :** 
-  `A E A A E A | B E B B E B | C E C C E E | D E D D E | B A`
+* **Mélodie :** Each bar groups six eighth notes into two dotted-quarter pulses (1-2-3, 4-5-6)
+
+```abc
+X:1
+T:Interstellar Main Theme
+C:Hans Zimmer
+M:6/8
+L:1/8
+Q:3/8=60
+K:Am
+"Fmaj7" A, E A, A, E A, | "Em/G" B, E B, B, E B, | "Am" C E C C E E | "G" D E D D E B, | "Am" A,6 :|
+```
 
 > *Note :* `E` se joue avec la mélodie avant chaque note : `E A`, `E E`, `E A`, `E A`, `E E`, `E A`, `E B`...
 
@@ -123,12 +134,39 @@ K:A clef=bass
    * Jouer les 2 mains ensemble.
 
 3. **Mélodie complète** avec le `E`.
-
 4. **Jouer les 2 mains ensemble.**
-
 5. **Changer le rythme main gauche** aligné avec la note basse (`A`, `B`, `C`, `D`).
 
 
+## Hit the Road Jack
+```abc
+X:1
+T:Hit the Road Jack
+C:Percy Mayfield (arr. Ray Charles)
+M:4/4
+L:1/8
+Q:1/4=172
+K:Am
+|: "Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
+w: Hit the road Jack and | _ don't you come back |
+"Am" c2 A2 "G" e2 e2 | "F" a2 a2 "E7" b2 a2 |
+w: no more, no more, | no more, no more. |
+"Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
+w: Hit the road Jack and | don't you come back |
+"Am" c2 A2 "G" z4 | "F" z4 "E7" z2 e2 :|
+w: no more. | What you |
+% --- Verse ---
+"Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
+w: say? Wo-man, oh | wo-man, don't |
+"Am" c2 A2 "G" z2 c2 | "F" d2 c2 "E7" d2 e2 |
+w: treat me so | mean, you're the mean-est old |
+"Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
+w: wo-man that I've | ev-er seen. |
+"Am" c2 A2 "G" z2 e2 | "F" e3 c "E7" d2 A2 |
+w: * * I | guess if you say |
+"Am" c2 A2 "G" z2 c2 | "F" d2 c2 "E7" d2 e2- | "Am" e4 "G" z4 | "F" z4 "E7" z4 |]
+w: so I'll have to | pack my things and go. | _ | |
+```
 ## Bob Marley 'No woman no cry"
 
 Uses the signature C - G/B - Am - F turnaround and C - F - C - G chorus cadence.
