@@ -22,6 +22,7 @@
 * ^ before a note for a sharp (^F), _ for a flat (_B), and = for a natural (=F).
 * square brackets ([CEG]), place chord
 * z = Rest for one default unit length - Z = One full measure of visible silence
+*  an abc w: line puts one syllable on each note, and rests don't take a syllable. The ~ joins words onto a single note. It shows as a space in the render but keeps the alignment.
 
 ## From a Lead Sheet
 
@@ -33,7 +34,7 @@ T:Lead Sheet
 M:4/4
 L:1/8
 K:G
-D2 | "G" B3 D "Bm/F#" B3 G | "Em" G2 F2 E2 F2 | "C" D3 G "G/B" B,2 E2 | "Am7" C8 |]
+D2 | "G" B3 D "Bm/F#" B3 A | "Em" A2 G2 F2 G2 | "C" E3 G "G/B" D2 G2 | "Am7" C8 |]
 ```
 
 1. Work on melody - then lower note of the accord - together. Bm/F#, means playing F# at the bottom [F#, B D]
@@ -139,6 +140,9 @@ K:Am
 
 
 ## Hit the Road Jack
+
+* [Very interesting analysis](https://piano-ology.com/blues-piano-lessons/hit-the-road-jack/)
+
 ```abc
 X:1
 T:Hit the Road Jack
@@ -148,24 +152,24 @@ L:1/8
 Q:1/4=172
 K:Am
 |: "Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
-w: Hit the road Jack and | _ don't you come back |
+w: Hit the road Jack | and don't you~come~back |
 "Am" c2 A2 "G" e2 e2 | "F" a2 a2 "E7" b2 a2 |
 w: no more, no more, | no more, no more. |
 "Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
-w: Hit the road Jack and | don't you come back |
+w: Hit the road Jack | and don't you~come~back |
 "Am" c2 A2 "G" z4 | "F" z4 "E7" z2 e2 :|
-w: no more. | What you |
+w: no more. | What~you |
 % --- Verse ---
 "Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
 w: say? Wo-man, oh | wo-man, don't |
 "Am" c2 A2 "G" z2 c2 | "F" d2 c2 "E7" d2 e2 |
-w: treat me so | mean, you're the mean-est old |
+w: treat me so | mean, you're~the mean-est~old |
 "Am" e3 c "G" d2 A2 | "F" z2 c2 "E7" d2 B2 |
 w: wo-man that I've | ev-er seen. |
 "Am" c2 A2 "G" z2 e2 | "F" e3 c "E7" d2 A2 |
 w: * * I | guess if you say |
 "Am" c2 A2 "G" z2 c2 | "F" d2 c2 "E7" d2 e2- | "Am" e4 "G" z4 | "F" z4 "E7" z4 |]
-w: so I'll have to | pack my things and go. | _ | |
+w: so I'll have~to | pack my things~and~go. | | |
 ```
 ## Bob Marley 'No woman no cry"
 
