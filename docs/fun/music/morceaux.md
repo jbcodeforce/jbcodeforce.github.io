@@ -24,6 +24,15 @@
 * z = Rest for one default unit length - Z = One full measure of visible silence
 *  an abc w: line puts one syllable on each note, and rests don't take a syllable. The ~ joins words onto a single note. It shows as a space in the render but keeps the alignment.
 
+## Joer avec d'autres musiciens
+1. Apprendre le morceau en collant les accords en MD. Maintenir la pedale a' chaque changement d'accord.
+1. Ajouter 1 ou 2 notes de passage
+1. Ajouter une petite rythmique: repeter l'accord 2x sur le 1/8 et 4/8 tempo
+1. Derouler les accords en arpege sur les 3 notes. En MG jouer la tierce pour ajouter de la profondeur
+1. MG deroule 2 notes (root, quinte) de l'accord et MD joue l'accord
+1. MG deroule et MD en arperge
+1. Melanger chaque techniques.
+
 ## From a Lead Sheet
 
 [From Matt Hodge Music video.](https://www.youtube.com/watch?v=e4RwdKrOvh4)
@@ -37,9 +46,9 @@ K:G
 D2 | "G" B3 D "Bm/F#" B3 A | "Em" A2 G2 F2 G2 | "C" E3 G "G/B" D2 G2 | "Am7" C8 |]
 ```
 
-1. Work on melody - then lower note of the accord - together. Bm/F#, means playing F# at the bottom [F#, B D]
-* Full Chord - played  octave below C4/ Em: [E,G,B,]. G/B: B at the bottom: [B,D,G,]- Am7: [A,C,E,G]
-* Play the LF with Bounce pattern: lower note at octabe below, and 2 or 3 chors notes one octave higher. Em, in measure 3, is longer, can be played twice in the measure
+1. Work on melody - then lower note of the accord (G, F#, E, E, C, B, A) - together. Bm/F#, means playing F# at the bottom [F#, B D]
+* Full Chord - played  octave below C4/ - G: [D,G,B]; Bm/F#: [F#,B,D]; Em: [E,G,B], C:[C,E,G]; G/B: B at the bottom: [B,D,G]; Am7: [A,C,E,G]
+* Play the Left Hand with Bounce pattern: lower note at octabe below, and 2 or 3 chors notes one octave higher. Em, in measure 3, is longer, can be played twice in the measure
 * Play chord as 3 notes arpeggio. Can also do a 158: root - quinte and root one octave higher
 * Add one note of the chord to the RH in the middle of the melody. Or add the 2nd after root note of the chord.
 

@@ -14,16 +14,16 @@ Le cycle des quintes est un outil visuel fondamental en musique qui organise les
 </figure>
 
 * En haut (12h) : On trouve Do majeur (C) et son relatif mineur La mineur (Am) (0 dièse, 0 bémol). Note : C'est la tonalité utilisée dans le morceau Interstellar 
-* Sens horaire (vers la droite) : On avance de quinte en quinte (C $\rightarrow$ G $\rightarrow$ D $\rightarrow$ A $\rightarrow$ E $\rightarrow$ B $\rightarrow$ F#). À chaque étape, on ajoute un dièse (#) à l'armure.
-* Sens anti-horaire (vers la gauche) : On descend de quinte en quinte, ce qui équivaut à monter de quarte en quarte (C $\rightarrow$ F $\rightarrow$ Bb $\rightarrow$ Eb $\rightarrow$ Ab $\rightarrow$ Db $\rightarrow$ Gb). À chaque étape, on ajoute un bémol (b) à l'armure.
+* Sens horaire (vers la droite) : On avance de quinte en quinte (C -> G -> D -> A -> E -> B -> F#). À chaque étape, on ajoute un dièse (#) à l'armure.
+* Sens anti-horaire (vers la gauche) : On descend de quinte en quinte, ce qui équivaut à monter de quarte en quarte (C -> F -> Bb -> Eb -> Ab -> Db -> Gb). À chaque étape, on ajoute un bémol (b) à l'armure.
 
 2. **Utilité pratique au piano:** Trouver les altérations d'une gamme : Permet de savoir immédiatement combien de touches noires jouer pour n'importe quelle gamme majeure ou mineure.
 
 * Identifier les relatifs mineurs: Chaque tonalité majeure (cercle extérieur) possède une gamme relative mineure (cercle intérieur) qui partage exactement les mêmes notes (ex. : C majeur et Am, ou F majeur et Dm).
 * Composer et accompagner à l'oreille : Les accords voisins sur le cycle sonnent très naturellement ensemble. Par exemple, autour de C, on trouve F (à gauche) et G (à droite), qui sont les accords principaux de nombreux morceaux (comme F - G - Am dans Interstellar).
-* Jouer la quinte à la main gauche : Comme mentionné à l'étape 2, la quinte d'une note (la note suivante dans le sens horaire du cycle, par exemple C pour F, ou D pour G) offre un soutien harmonique très stable et ouvert pour enrichir la basse.
 
-### Gammes
+#### Exercises
+* Jouer la quinte à la main gauche : Comme mentionné à l'étape 2, la quinte d'une note (la note suivante dans le sens horaire du cycle, par exemple C pour F, ou D pour G) offre un soutien harmonique très stable et ouvert pour enrichir la basse.
 
 * Travailler toutes les gammes en allant vers la droite du cercle de quinte.
 
@@ -56,10 +56,10 @@ Un accord musical se construit en empilant des notes espacées par des intervall
 
 
 * Les accords de 7e: Do – Mi – Sol – Si pour un Cmaj7, ou Do – Mi – Sol – Si♭ pour un C7.
-* On passe d'un accord majeur a un mineur en diminuant la tierce d'un demi ton.
+* On passe d'un accord majeur a' un mineur en diminuant la tierce d'un demi ton.
 * Dans un accord, si la quinte est en bemol, d'accord est diminue. noté dim ou avec un petit cercle °
 * Un accord augmente lorsque la quinte est en Dieze.
-* Pour les renversements : On garde les mêmes notes, mais on change la note la plus grave 
+
 
 ```abc
 X:1
@@ -68,6 +68,16 @@ M:4/4
 L:1/2
 K:C
 "C"[CEG] "Cm"[C_EG] | "Cdim"[C_E_G] "Caug"[CE^G] |]
+```
+
+ * Pour les renversements : On garde les mêmes notes, mais on change la note la plus grave: 1er renversement = tierce en premier. 2iem renversement = quinte en premier. L'objectif est de limiter le mouvement des mains
+```abc
+X:1
+T:Renversement d'accord
+M:4/4
+L:1/2
+K:C
+"C"[CEG] "1er C"[EG'C'] | "2iem C"[GC'E']|]
 ```
 
 
@@ -81,6 +91,7 @@ K:C
 ```
 
 Un accord diminué s'enchaîne le plus efficacement comme accord de passage chromatique : placez-le un demi-ton en dessous de l'accord cible pour créer une tension qui se résout naturellement en montant.
+
 * En tonalité de Sol (G) : G → G♯dim7 → Am7 (la basse monte : Sol → Sol♯ → La).
 * Autre classique en Sol : Am7 → A♯dim7 → Bm7 (la basse monte : La → La♯ → Si).
 

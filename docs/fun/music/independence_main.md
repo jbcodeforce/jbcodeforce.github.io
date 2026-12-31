@@ -61,7 +61,7 @@ Changer de gamme: G, D, A, E, B, F#, Eb
 | Ab | Ab Bb C Db |
 | Db | Dd Eb F G |
 
-* Clockwise quite circle
+* Clockwise quinte circle
 
 | MG | MD |
 | --- | ---|
@@ -71,8 +71,6 @@ Changer de gamme: G, D, A, E, B, F#, Eb
 | A | A B C# D E |
 | E | E F# G# A B |
 
-
-
 ## 4.3 Techniques main gauche
 
 * **MG:** Jouer la fondamentale 1 octave + bas que la main droite. **MD:** accord : tenir la pédale pour le transfert entre accord
@@ -80,6 +78,18 @@ Changer de gamme: G, D, A, E, B, F#, Eb
 * **Accords de Interstellar :** `F` (`F A C`) `G` `Am` `G`
   * *G et Am renversés :* `G` = $D_5 G_3 B_1$ | `Am` = $E_5 A_3 C_1$
 
+## Exercice Vitesse
+
+* MG: 3 notes une apres l'autre en montant. C puis D puis E. Doigt 5,4,3
+* MD: Joue les 3 notes en descendant.
+
+| MG | MD |
+| --- | --- |
+| C | E -> D -> C  x3 |
+| D | F -> E -> D  x3 |
+| E | G -> F -> E  x3 |
+
+Changer de gamme: E...
 ---
 
 
