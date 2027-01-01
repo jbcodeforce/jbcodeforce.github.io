@@ -22,7 +22,7 @@
 * ^ before a note for a sharp (^F), _ for a flat (_B), and = for a natural (=F).
 * square brackets ([CEG]), place chord
 * z = Rest for one default unit length - Z = One full measure of visible silence
-*  an abc w: line puts one syllable on each note, and rests don't take a syllable. The ~ joins words onto a single note. It shows as a space in the render but keeps the alignment.
+* An abc w: line puts one syllable on each note, and rests don't take a syllable. The ~ joins words onto a single note. It shows as a space in the render but keeps the alignment.
 
 ## Joer avec d'autres musiciens
 1. Apprendre le morceau en collant les accords en MD. Maintenir la pedale a' chaque changement d'accord.

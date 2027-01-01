@@ -22,7 +22,13 @@ Le cycle des quintes est un outil visuel fondamental en musique qui organise les
 * Identifier les relatifs mineurs: Chaque tonalité majeure (cercle extérieur) possède une gamme relative mineure (cercle intérieur) qui partage exactement les mêmes notes (ex. : C majeur et Am, ou F majeur et Dm).
 * Composer et accompagner à l'oreille : Les accords voisins sur le cycle sonnent très naturellement ensemble. Par exemple, autour de C, on trouve F (à gauche) et G (à droite), qui sont les accords principaux de nombreux morceaux (comme F - G - Am dans Interstellar).
 
+### Gammes
+* Gamme majeure: 1 ton, 1 ton, 1/2 ton, 1 ton, 1 ton, 1 ton, 1/2 ton
+* La gamme naturelle mineure se retrouve a partir de la gamme majeure, et en partant de la 6ieme note de cette gamme. ex: C -> A 6ieme note.
+* Gamme Pentotonique: 1,2,3,5,6 notes de la gamme
+
 #### Exercises
+
 * Jouer la quinte à la main gauche : Comme mentionné à l'étape 2, la quinte d'une note (la note suivante dans le sens horaire du cycle, par exemple C pour F, ou D pour G) offre un soutien harmonique très stable et ouvert pour enrichir la basse.
 
 * Travailler toutes les gammes en allant vers la droite du cercle de quinte.
@@ -37,9 +43,28 @@ Le cycle des quintes est un outil visuel fondamental en musique qui organise les
 | B major |	| | |
 | F#  |	| | |
 
-* Gamme majeure: 1 ton, 1 ton, 1/2 ton, 1 ton, 1 ton, 1 ton, 1/2 ton
-* La gamme naturelle mineure se retrouve a partir de la gamme majeure, et en partant de la 6ieme note de cette gamme. ex: C -> A 6ieme note.
-* Gamme Pentotonique: 1,2,3,5,6 notes de la gamme
+* Intervals: MD pas necessairement en progression, mais passe d'un interval a' un autre. 60 BPM
+
+```abc
+X:1
+T:Intervals: D-Major
+M:3/4
+L:1/4
+K:Am
+[CD] [CE] [CF] | [CG] [CA] [CB] |]
+w: Major~2nd Major~3nd Perfect~4th Perfect~5th Major~6th Major~7th
+```
+
+
+```abc
+X:1
+T:Intervals : D-Minor
+M:3/4
+L:1/4
+K:Am
+[C_D] [C_E] [C^F] | [C_A] [C_B] |]
+w: Minor~2nd Minor~3nd Augmented~4th Minor~6th Minor~7th
+```
 
 ### Accords
 
@@ -64,24 +89,26 @@ Un accord musical se construit en empilant des notes espacées par des intervall
 ```abc
 X:1
 T:Construction des accords en Do
-M:4/4
+M:3/4
 L:1/2
 K:C
-"C"[CEG] "Cm"[C_EG] | "Cdim"[C_E_G] "Caug"[CE^G] | "Cdim7"[C_E_G__B] |]
+"C"[CEG] "Cm"[C_EG] "Cdim"[C_E_G] | "Caug"[CE^G]  "Cdim7"[C_E_G__B] |]
 ```
 
  * Pour les renversements : On garde les mêmes notes, mais on change la note la plus grave: 1er renversement = tierce en premier. 2iem renversement = quinte en premier. L'objectif est de limiter le mouvement des mains entre accords.
 ```abc
 X:1
-T:Renversement d'accord
-M:4/4
+T:Renversements d'accord -60BPM
+M:3/4
 L:1/2
 K:C
-"C"[CEG] "1er C"[EG'C'] | "2iem C"[GC'E']|]
+"C"[CEG] "C/E"[EGC'] | "C/G"[GC'E'] | "Cm" [C_EG] "Cm/Eb" [_EGC'] "Cm/Gb" [GC'_E']|]
+w: ~ 1st~inv 2nd~inv ~ 1st~inv 2nd~inv
 ```
 
+* Travailler sur chacun des accords
 
-Un accord diminué s'enchaîne le plus efficacement comme accord de passage chromatique : placez-le un demi-ton en dessous de l'accord cible pour créer une tension qui se résout naturellement en montant.
+* Un accord diminué s'enchaîne le plus efficacement comme accord de passage chromatique : placez-le un demi-ton en dessous de l'accord cible pour créer une tension qui se résout naturellement en montant.
 
 * En tonalité de Sol (G) : G → G♯dim7 → Am7 (la basse monte : Sol → Sol♯ → La).
 * Autre classique en Sol : Am7 → A♯dim7 → Bm7 (la basse monte : La → La♯ → Si).
@@ -105,7 +132,7 @@ Tonality starts with a scale, which generates a chord family.
 
 ### Tonalite Majeure
 
-Example: C major. Stack thirds on each of its seven notes and you get the diatonic chords:
+Example: C major. Stack thirds on each of its seven notes and you get the **diatonic chords**:
 
 | Degree |	 C major Chord | Notes| A Chord | Notes |
 |------- | ----- | ---- |---- |---- |
@@ -118,6 +145,17 @@ Example: C major. Stack thirds on each of its seven notes and you get the diaton
 | VII˚  | Bdim    | B-D-F | G#˚ | G#-B-D |
 
 Un accord en C majeur est `iii` en A mineur, un `IV` en G majeur, ...
+
+
+```abc
+X:1
+T:D Major Diatonic Chords
+M:4/4
+L:1/4
+K:C clef=bass
+"C"[C,E,G,] "Dm"[D,F,A,] "Em"[E,G,B,] "F"[F,A,C] | "G" [G,B,D] "Am"[A,CE] "B˚"[B,DF] |]
+w:  I ii iii IV V vi vii˚
+```
 
 **Common progressions:**
 
@@ -134,6 +172,7 @@ Un accord en C majeur est `iii` en A mineur, un `IV` en G majeur, ...
 X:1
 T:G Major Diatonic Chords
 M:4/4
+Q:60
 L:1/4
 K:G
 "G"[GBd] "Am"[Ace] "Bm"[Bdf] "C"[ceg] | "D"[dfa] "Em"[egb] "F#dim"[fac'] "G"[GBd] |]
