@@ -67,10 +67,10 @@ T:Construction des accords en Do
 M:4/4
 L:1/2
 K:C
-"C"[CEG] "Cm"[C_EG] | "Cdim"[C_E_G] "Caug"[CE^G] |]
+"C"[CEG] "Cm"[C_EG] | "Cdim"[C_E_G] "Caug"[CE^G] | "Cdim7"[C_E_G__B] |]
 ```
 
- * Pour les renversements : On garde les mêmes notes, mais on change la note la plus grave: 1er renversement = tierce en premier. 2iem renversement = quinte en premier. L'objectif est de limiter le mouvement des mains
+ * Pour les renversements : On garde les mêmes notes, mais on change la note la plus grave: 1er renversement = tierce en premier. 2iem renversement = quinte en premier. L'objectif est de limiter le mouvement des mains entre accords.
 ```abc
 X:1
 T:Renversement d'accord
@@ -80,15 +80,6 @@ K:C
 "C"[CEG] "1er C"[EG'C'] | "2iem C"[GC'E']|]
 ```
 
-
-```abc
-X:1
-T:Notes bémolisées et accords diminués
-M:4/4
-L:1/2
-K:C
-"Cdim"[C_E_G] "Cdim7"[C_E_G__B] |]
-```
 
 Un accord diminué s'enchaîne le plus efficacement comme accord de passage chromatique : placez-le un demi-ton en dessous de l'accord cible pour créer une tension qui se résout naturellement en montant.
 
@@ -106,7 +97,7 @@ K:G
 
 ### Tonalite
 
-Un morceau de musique est organize autour d'une note / root de la gamme = la tonique. Chaque notes et accrod on un role de stabilite du tons entre les accords.
+Un morceau de musique est organize autour d'une note / root de la gamme = la tonique. Chaque note et accord ont un role de stabilite du ton entre les accords.
 
 > Tonality is essentially a hierarchy of "rest" and "movement," and chords are the main way that hierarchy gets expressed.
 
@@ -116,15 +107,15 @@ Tonality starts with a scale, which generates a chord family.
 
 Example: C major. Stack thirds on each of its seven notes and you get the diatonic chords:
 
-| Degree |	Chord |	Notes|
-|-------- | ----- | ---- |
-| I	    | C major | C–E–G |
-| ii    | D minor | D–F–A |
-| iii   | E minor |	E–G–B |
-| IV    | F major |	F–A–C |
-| V     | G major |	G–B–D |
-| vi    | A minor |	A–C–E |
-| VIIo  | Bdim    | B-D-F |
+| Degree |	 C major Chord | Notes| A Chord | Notes |
+|------- | ----- | ---- |---- |---- |
+| I	    | C major | C–E–G | A | A-C#-E | 
+| ii    | D minor | D–F–A | Bm | B-D-F#|
+| iii   | E minor |	E–G–B | C#m | C#-E-G# |
+| IV    | F major |	F–A–C | D |D-F#-A |
+| V     | G major |	G–B–D | E | E-G#-B|
+| vi    | A minor |	A–C–E | F#m | F#-A-C#|
+| VII˚  | Bdim    | B-D-F | G#˚ | G#-B-D |
 
 Un accord en C majeur est `iii` en A mineur, un `IV` en G majeur, ...
 
@@ -146,7 +137,7 @@ M:4/4
 L:1/4
 K:G
 "G"[GBd] "Am"[Ace] "Bm"[Bdf] "C"[ceg] | "D"[dfa] "Em"[egb] "F#dim"[fac'] "G"[GBd] |]
-w:  I ii iii IV V vi viio
+w:  I ii iii IV V vi vii˚
 ```
 
 ### Tonalite Mineure
@@ -155,13 +146,16 @@ To build the 7 diatonic triads in a natural minor key, stack every other note (i
 
 | Degree |	Chord |	Notes|
 |-------- | ----- | ---- |
-| i	    | A minor |	A–C–E |
-| IIo    | Bdim | B-D–F |
-| III   | C major | C–E–G |
+| i	    | A minor |	A–C–E, C-E-A |
+| IIo    | Bdim | B-D–F, D-F-B |
+| III   | C major | C–E–G, G-C-E |
 | iv    | Dm |	D-F-A |
 | v     | Em |	E-G–B |
-| VI    | F |	F-A–C |
-| VII    | G |	G–B–D |
+| VI    | F |	F-A–C, C-F-A |
+| VII    | G |	G–B–D, D-G-B |
+
+
+Toutes les touches blanches du piano.
 
 ```abc
 X:1
@@ -169,8 +163,7 @@ T:A Natural Minor Diatonic Triads
 M:4/4
 L:1/4
 K:Am
-"i (Am)" [ACE] "ii° (Bdim)" [BDF] "III (C)" [CEG] "iv (Dm)" [DFA] |
-"v (Em)" [EGB] "VI (F)" [FAC] "VII (G)" [GBD] "i (Am)" [ACE] |]
+"i (Am)" [ACE] "ii° (Bdim)" [BDF] "III (C)" [CEG] "iv (Dm)" [DFA] "v (Em)" [EGB] "VI (F)" [FAC] "VII (G)" [GBD] |]
 ```
 
 ## Rythmes
@@ -262,8 +255,11 @@ Entrainement different rythmes with different tonalitees:
     * H M B M
     * H B M B
 * Prendre les sequences d'accord: accord plaque main gauche, arpege main droite 
-    * Stand by me:  C C Am Am | F G C C 
-    * Let it Be: C G Am F | C G F C
+    * Stand by me:  
+        - MG: C       C  Am Am | F         G       C C
+        - MD: C,E,G,C -  A,C,E,A | F,A,C,F G,B,D,G 
+    * Let it Be: 
+        -MG: C G Am F | C G F C
 
 ## Note de Passage
 
@@ -277,8 +273,8 @@ Cibler 3 parties par session. Une session par jour.
 
 1. [Independance des mains](./independence_main.md)
 1. [Arpeges](#arpege)
-1. [Gammes](#gammes)
-1. [Rythme](#rythmes)
+1. [Gammes](#exercises)
+1. [Rythmes](#rythmes)
 1. [Morceaux a' travailler](morceaux.md)
 
-# [Impro](./improvisation.md)
+### >> [Impro](./improvisation.md)
